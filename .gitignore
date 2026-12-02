@@ -1,0 +1,11 @@
+# Ignoring all Advent of Code private input files
+input.txt
+
+# Ignoring executable files
+*.exe
+
+# Ignoring build output
+build/
+
+# Ignoring VS Code settings
+.vscode/
